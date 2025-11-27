@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co/d4VpzJ0w/Qhtc8x-Swhx-Da8r4oe-X9khqt2n-YOss-EYdxtr4u3wn.jpg",
+    "title": "Wireless Headphone",
+    "description": "High-quality audio experience with noise cancellation...",
+    "price": "$49",
+    "details": "View Details"
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co/YFbCxy9M/smart-watch-realistic-image-black-1284-11873.jpg",
+    "title": "Smart Watch",
+    "description": "Track health, fitness and notifications with ease...",
+    "price": "$79",
+    "details": "View Details"
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co/d0FcPpJc/images.jpg",
+    "title": "Bluetooth Speaker",
+    "description": "Portable speaker with deep bass and long battery life...",
+    "price": "$35",
+    "details": "View Details"
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co/fdGdFRGH/pexels-photo-2115256.webp",
+    "title": "Gaming Mouse",
+    "description": "Precision tracking and RGB lighting for gamers...",
+    "price": "$29",
+    "details": "View Details"
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co/9mV94PWk/Baseus-Ultra-Stable-Series-Desktop-Laptop-Stand-4-Gear-Adjustable-2.jpg",
+    "title": "Laptop Stand",
+    "description": "Ergonomic metal stand suitable for all laptops...",
+    "price": "$18",
+    "details": "View Details"
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co/BpTB07Q/20240106-1704519750-896835.jpg",
+    "title": "USB-C Hub",
+    "description": "Multi-port adapter for fast data and video output...",
+    "price": "$22",
+    "details": "View Details"
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co/d4VpzJ0w/Qhtc8x-Swhx-Da8r4oe-X9khqt2n-YOss-EYdxtr4u3wn.jpg",
+    "title": "Wireless Headphone",
+    "description": "High-quality audio experience with noise cancellation...",
+    "price": "$49",
+    "details": "View Details"
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co/YFbCxy9M/smart-watch-realistic-image-black-1284-11873.jpg",
+    "title": "Smart Watch",
+    "description": "Track health, fitness and notifications with ease...",
+    "price": "$79",
+    "details": "View Details"
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co/d0FcPpJc/images.jpg",
+    "title": "Bluetooth Speaker",
+    "description": "Portable speaker with deep bass and long battery life...",
+    "price": "$35",
+    "details": "View Details"
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co/fdGdFRGH/pexels-photo-2115256.webp",
+    "title": "Gaming Mouse",
+    "description": "Precision tracking and RGB lighting for gamers...",
+    "price": "$29",
+    "details": "View Details"
+  },
+  {
+    "id": 11,
+    "image": "https://i.ibb.co/9mV94PWk/Baseus-Ultra-Stable-Series-Desktop-Laptop-Stand-4-Gear-Adjustable-2.jpg",
+    "title": "Laptop Stand",
+    "description": "Ergonomic metal stand suitable for all laptops...",
+    "price": "$18",
+    "details": "View Details"
+  },
+  {
+    "id": 12,
+    "image": "https://i.ibb.co/BpTB07Q/20240106-1704519750-896835.jpg",
+    "title": "USB-C Hub",
+    "description": "Multi-port adapter for fast data and video output...",
+    "price": "$22",
+    "details": "View Details"
+  }
+]
