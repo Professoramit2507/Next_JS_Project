@@ -1,17 +1,6 @@
-// import React from 'react';
-
-// export default async function Page({params}) {
-//     const {id} = await params;
-//     return (
-//         <div>
-//             Product details  : {id}
-//         </div>
-//     );
-// }
 
 
-
-// pages/products/[id].js
+"use client";
 import { useRouter } from 'next/router';
 import React, { useEffect, useState } from 'react';
 
